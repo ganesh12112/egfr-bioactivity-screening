@@ -1,0 +1,4 @@
+activity_class,n_compounds,mean_violations,compliant_n,compliant_pct
+Active,8029,0.95,5411,67.4
+Inactive,938,0.41,838,89.3
+Intermediate,1867,0.62,1544,82.7

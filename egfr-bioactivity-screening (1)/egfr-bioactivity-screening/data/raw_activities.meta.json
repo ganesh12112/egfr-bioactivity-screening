@@ -1,0 +1,8 @@
+{
+  "target_chembl_id": "CHEMBL203",
+  "source_file": "C:\\Users\\ganes\\Downloads\\egfr-bioactivity-screening (1)\\egfr-bioactivity-screening\\Bioactivity data for target CHEMBL203 (Epidermal growth factor receptor) - IC50\\Bioactivity data for target CHEMBL203 (Epidermal growth factor receptor) - IC50.csv",
+  "saved_utc": "2026-12-03T13:10:25.743722+00:00",
+  "n_records": 26600,
+  "n_unique_molecules": 14776,
+  "sha256_raw_csv": "0ea0646ed292fa22fb614d31663d9e9e1d959f83e15de2c3ee8ca0eaf966a2b7"
+}
